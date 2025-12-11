@@ -1,0 +1,77 @@
+.sprint-task-section {
+  padding: 1.5rem;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 15px;
+}
+
+.sprint-task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.sprint-task-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sprint-task-table thead {
+  background-color: #f3f4fa;
+}
+
+.sprint-task-table th,
+.sprint-task-table td {
+  padding: 0.75rem;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.bug-title-button {
+  background: none;
+  border: none;
+  color: #0d6efd;
+  cursor: pointer;
+  padding: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: left;
+}
+
+.bug-title-button:hover,
+.bug-title-button:focus {
+  text-decoration: underline;
+}
+
+.status-cell {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  margin-right: 2px;
+  vertical-align: middle;
+}
+
+.dropdown-status {
+  width: 110px;
+  border-radius: 6px;
+  border: 1px solid #dee2e6;
+  background: #f8fafc;
+  font-weight: 500;
+  transition: box-shadow .15s;
+  box-shadow: 0 0 0 2px #cce3fa1a;
+}
+.dropdown-status:focus {
+  box-shadow: 0 0 2px 2px #3b82f6;
+  border-color: #3b82f6;
+}
